@@ -1,0 +1,37 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>YouTube Feed Snapshots</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="header">
+    <div class="logo">YT</div>
+    <div>
+      <h1>YouTube Feed Snapshots</h1>
+      <div class="small">Capture & browse Home recommendations</div>
+    </div>
+    <div class="controls">
+      <button id="manualCapture" title="Capture now">Capture now</button>
+      <button id="clearAll" title="Clear all snapshots">Clear all</button>
+    </div>
+  </div>
+
+  <div class="stats">
+    <span id="totalSnapshots">Snapshots: 0</span> · <span id="totalVideos">Videos saved: 0</span>
+  </div>
+
+  <div id="snapshots" class="snapshots">
+    <div class="empty">Loading snapshots…</div>
+  </div>
+
+  <div class="footer">
+    <div class="pill" id="lastUpdate">Last update: —</div>
+    <div class="small">v1.0 · <span style="color:var(--accent)">Auto</span> capture</div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

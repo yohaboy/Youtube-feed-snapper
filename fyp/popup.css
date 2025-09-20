@@ -1,0 +1,45 @@
+:root{
+  --bg:#0f0f10;
+  --panel:#181818;
+  --muted:#bcbcbc;
+  --accent:#ff0000;
+  --card:#141414;
+  --radius:10px;
+  --gap:10px;
+}
+html,body{
+  margin:0;padding:12px;font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;color:#fff;background:var(--bg);width:420px;
+}
+.header{
+  display:flex;align-items:center;gap:10px;margin-bottom:8px;
+}
+.logo{
+  width:36px;height:36px;border-radius:6px;background:var(--accent);display:flex;align-items:center;justify-content:center;font-weight:700;color:#fff;
+}
+h1{font-size:16px;margin:0}
+.controls{margin-left:auto;display:flex;gap:8px}
+button {background:transparent;border:1px solid #333;color:var(--muted);padding:6px 8px;border-radius:8px;cursor:pointer}
+button.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.stats{margin:10px 0;color:var(--muted);font-size:13px}
+.snapshots{display:flex;flex-direction:column;gap:8px;max-height:420px;overflow:auto;padding-right:6px}
+.snapshot{background:var(--panel);padding:8px;border-radius:10px;border:1px solid #222}
+.snap-header{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.snap-meta{font-size:12px;color:var(--muted)}
+.snap-videos{margin-top:8px;display:none;flex-direction:column;gap:6px}
+.video{display:flex;gap:8px;align-items:center;padding:6px;border-radius:8px;background:var(--card);cursor:pointer}
+.video img{width:92px;height:52px;object-fit:cover;border-radius:6px}
+.video .info{flex:1}
+.video .title{font-size:13px;line-height:1.1;color:#fff;margin-bottom:4px}
+.video .meta{font-size:12px;color:var(--muted)}
+.empty{color:var(--muted);text-align:center;padding:20px}
+.small{font-size:12px;color:var(--muted)}
+a {color:inherit}
+.footer{margin-top:10px;display:flex;justify-content:space-between;gap:8px}
+.pill{background:#0b0b0b;border-radius:999px;padding:6px 10px;border:1px solid #222;font-size:12px;color:var(--muted)}
+.toggle{cursor:pointer;color:var(--muted);font-size:12px}
+.loader{width:16px;height:16px;border-radius:50%;border:2px solid rgba(255,255,255,0.06);border-top-color:var(--accent);animation:spin 1s linear infinite;display:inline-block}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (max-width:420px){
+  html,body{width:360px}
+  .video img{width:120px;height:68px}
+}
